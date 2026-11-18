@@ -10,8 +10,12 @@
     "windows": [
       {
         "title": "performancepet",
-        "width": 800,
-        "height": 600
+        "width": 256,
+        "height": 256,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "decorations": false,
+        "resizable": false
       }
     ],
     "security": {
