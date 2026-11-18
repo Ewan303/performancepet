@@ -1,5 +1,4 @@
 {
-  "$schema": "https://schema.tauri.app/config/2",
   "productName": "performancepet",
   "version": "0.1.0",
   "identifier": "io.github.yourusername.performancepet",
