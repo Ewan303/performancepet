@@ -1,11 +1,20 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Performance Pet</title>
+    <link rel="stylesheet" href="./styles.css" />
   </head>
 
   <body>
-    <main class="container">
-      <h1></h1>
+    <main class="pet-widget">
+      <div id="pet" aria-label="Hold and drag to move your pet" title="Hold and drag me">
+        🐈
+      </div>
+      <button id="drop-button" type="button">Fall to taskbar</button>
+      <p id="status" role="status" aria-live="polite">Drag the pet to place it.</p>
     </main>
+    <script type="module" src="./main.js"></script>
   </body>
 </html>

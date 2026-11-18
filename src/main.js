@@ -1,7 +1,10 @@
-const { invoke } = window.__TAURI__.core;
+const { currentMonitor, getCurrentWindow } = window.__TAURI__.window;
+const { PhysicalPosition } = window.__TAURI__.dpi;
 
-let greetInputEl;
-let greetMsgEl;
+const petWindow = getCurrentWindow();
+const pet = document.querySelector("#pet");
+var isFalling = false;
 
-window.addEventListener("DOMContentLoaded", () => {
-});
+function showError(message, error) {
+  console.error(message, error);
+}
