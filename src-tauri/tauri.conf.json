@@ -15,6 +15,7 @@
         "transparent": true,
         "alwaysOnTop": true,
         "decorations": false,
+        "shadow": false,
         "resizable": false
       }
     ],
