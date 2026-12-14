@@ -10,7 +10,7 @@
     "windows": [
       {
         "title": "performancepet",
-        "width": 256,
+        "width": 512,
         "height": 256,
         "transparent": true,
         "alwaysOnTop": true,

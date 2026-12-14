@@ -7,9 +7,30 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   
-  <body>
+  <body data-bubble-side="right">
     <main class="pet-widget">
-      <img id="pet" src="./assets/idle/0001.png" alt="Desktop pet" draggable="false" />
+      <img id="pet" src="./assets/idle/0000.png" alt="Desktop pet" draggable="false" />
+      <aside class="speech-bubble" aria-label="Pet speech and system usage">
+        <p id="pet-speech" aria-live="polite">Keeping an eye on your system.</p>
+        <div class="speech-stats" aria-label="System usage">
+          <div class="pet-stat">
+            <span>CPU</span>
+            <span id="cpu-usage">--%</span>
+          </div>
+          <div class="pet-stat">
+            <span>RAM</span>
+            <span id="ram-usage">--%</span>
+          </div>
+          <div class="pet-stat">
+            <span>Disk</span>
+            <span id="disk-usage">--%</span>
+          </div>
+          <div class="pet-stat pet-stat-network">
+            <span>Network</span>
+            <span id="network-usage">D -- / U -- KB/s</span>
+          </div>
+        </div>
+      </aside>
     </main>
     <script type="module" src="./main.js"></script>
   </body>
