@@ -50,14 +50,14 @@ const animationByState = {
   [petStates.WALKING]: "walk",
 };
 const speechByState = {
-  [petStates.IDLE]: "KEEPING A W4TCHFUL EY3 OF YOUR SYSTEM!!1! ^-^",
-  [petStates.GRABBED]: "H3RE 4RE YOUR SYSTEM STATS!1!1! oᴗo",
+  [petStates.IDLE]: "KEEPING A W4TCHFUL EY3 OF YOUR SYSTEM!!1! ^ᴗ^",
+  [petStates.GRABBED]: "I 4M BEING GRABBED!1!1! o-o",
   [petStates.FALLING]: " °ㅁ°  °ㅁ°  °ㅁ° I AM FALLING,,.",
   [petStates.WALKING]: "TAKING A STROLL 4ROUND YOUR SYST3M!1! ^v^ ^v^",
 };
 const danceSpeech = "WO0H0O!1! ᕕ( ᐛ )ᕗ ᕕ( ᐛ )ᕗ";
-const shrugSpeech = "I DON'T KNOW THAT KEY!1! ¯\\_(ツ)_/¯";
-const pausedSpeech = "TAKING A BREAK UNTIL YOU PRESS R!1! z_z";
+const shrugSpeech = "I DON'T KNOW THAT KEY!1! S0Z!1! 乁(ツ)ㄏ";
+const pausedSpeech = "HER3 4RE YOUR STATS!!1 (REPRESS R TO UNFREEZE ME!1! z_z)";
 let bubbleScreenCenterX = null;
 const frameNumberStep = 3;
 
