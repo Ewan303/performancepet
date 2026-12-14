@@ -152,6 +152,7 @@ let movementPaused = false;
 let dancing = false;
 let shrugging = false;
 let shrugTimeout = null;
+let speechBubbleHidden = false;
 
 function updatePetPresentation() {
   const animation = shrugging
@@ -667,6 +668,11 @@ function triggerShrug() {
   }, frameCount * 3 * (3000 / 60));
 }
 
+function toggleSpeechBubble() {
+  speechBubbleHidden = !speechBubbleHidden;
+  document.body.dataset.bubbleHidden = String(speechBubbleHidden);
+}
+
 window.addEventListener("keydown", (event) => {
   if (event.repeat || event.ctrlKey || event.altKey || event.metaKey) return;
 
@@ -679,6 +685,11 @@ window.addEventListener("keydown", (event) => {
   if (key === "d") {
     event.preventDefault();
     toggleDance();
+    return;
+  }
+  if (key === "h") {
+    event.preventDefault();
+    toggleSpeechBubble();
     return;
   }
   if (["shift", "control", "alt", "meta", "capslock", "numlock"].includes(key)) return;

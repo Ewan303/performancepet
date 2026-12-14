@@ -70,6 +70,10 @@ body[data-pet-state="walking"][data-walk-direction="left"] #pet {
   transform: translateY(-50%);
 }
 
+body[data-bubble-hidden="true"] .speech-bubble {
+  display: none;
+}
+
 body[data-bubble-side="left"] .speech-bubble {
   left: 72px;
 }
